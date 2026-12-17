@@ -30,7 +30,7 @@
 
 ### CH110 Advanced General Chemistry with Quantitative Analysis Lab 2
 
-10. [Qualitative Analysis]()
+10. [Qualitative Analysis](qualitative_analysis)
 11. [Cryscopic Determination of Ionic Compounds]()
 12. [Studying the Effect of Ionic Strength on Equilibrium]()
 13. [Acid-Base Titrations with Indicators]()
