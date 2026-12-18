@@ -43,7 +43,7 @@ For this experiment you will work in pairs. Make sure to prepare your notebook w
 
 - Immediately begin wobbling the thermometer from side to side. Begin collecting temperature data after 10 seconds. (The stirring with the thermometer will ensure that no crystals form on the edges prematurely.)
 
-- Record temperatures at 20 second intervals for at least 6 minutes or until frozen. Make sure to stir constantly between readings.
+- Record temperatures at 20 second intervals until you have at least 5 readaings after the sample has frozen, typically at least 6 - 8 minutes. Make sure to stir constantly between readings.
 
 - Remove the test tube from the ice bath and place it into a warm water bath on your bench for 1-2 minutes to melt the solvent in the tube.
 
@@ -67,7 +67,7 @@ Between each run, check that your cooling bath is still at about $$-15^{\circ}{\
 
 - Replace the stopper and thermometer into the test tube.
 
-- Cool the test tube in the ice bath and take readings for *at least 6 minutes*, or until frozen.
+- Cool the test tube in the ice bath and take readings for *at least 6 - 8 minutes*, or until you have a few data points after the sample is frozen.
 
 - Thaw the frozen solution and warm to room temperature. Perform at least two more trials (three trials in total) of this part, using new solutions (weigh-out a different portion -- with different mass -- of compound each time).
 
