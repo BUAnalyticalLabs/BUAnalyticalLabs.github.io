@@ -31,7 +31,7 @@ Certain combinations of anions and cations are insoluble in aqueous solution, an
 
 |                         | $${\rm Ag^+} $$ | $${\rm Ba^{2+}}$$ | $${\rm Mn^2+}$$ | $${\rm ^* Na^+}$$ | $${\rm NH_4}$$ | $${\rm Zn^{2+}}$$ |
 |:-----------------------:|:---------------:|:-----------------:|:---------------:|:-----------------:|:--------------:|:----------------:|
-| $${\rm Cl^-}$$          |                 |                   |                 |                   |                |                  |
+| $${\rm Cl^-}$$          | P$$^{\dagger}$$ |                   |                 |                   |                |                  |
 | $${\rm CO_3^{2-}}$$     |       P         |         P         |        P        |                   |        O       |        P         |
 | $${\rm C_2 O_4^{2-}} $$ |       P         |         P         |        P        |                   |                |        P         |
 | $${\rm NO_3^-}$$        |                 |                   |                 |                   |                |                  |
@@ -40,6 +40,7 @@ Certain combinations of anions and cations are insoluble in aqueous solution, an
 | $${\rm S_2 O_3^2-}$$    |       O         |                   |                 |                   |                |                  |
 
 $${\rm ^* K^+}$$ behaves identically to $${\rm Na^+}$$
+
 $$^{\dagger}$$ It is best to refrain from using HCl as a source of $${\rm Cl^-}$$
 
 ### Acid-base reactions 
@@ -82,7 +83,7 @@ It should be clear that in order to successfully navigate this type of analysis,
 
 A flowchart is a general term for a series of chemical investigations that will help to identify the species present. For example, say that we've already correctly identified the $${\rm C_2 O_4^{2-}}$$ oxalate solution.
 
-A flowchart for using this solution to test the others is depicted in (Figure 1)[fig:flowchart_sample]. The information obtained from this analysis is then used in further analyses until all of the solutions are identified. To design your flowchart, keep the following guidelines in mind:
+A flowchart for using this solution to test the others is depicted in [Figure 1](#fig:flowchart_sample). The information obtained from this analysis is then used in further analyses until all of the solutions are identified. To design your flowchart, keep the following guidelines in mind:
 
 - You will not know the identity of *any* of the solutions. They will all be unmarked and indistinguishable.
 
