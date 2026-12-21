@@ -46,7 +46,7 @@
 
 1. [Tools of the Trade: Spreadsheets and Typesetting](excel_workshop)
 2. [Molecular Size Determination](molecular_size_monolayer)
-3. [Gravimetry Determination of Calcium]()
+3. [Gravimetry Determination of Calcium](gravimetry_statistics)
 4. [Statistical Survey of Indicators]()
 5. [Potentiometric Titrations of Weak Acids]()
 6. [Introdution to Molecular Spectroscopy](spectroscopy_workshop)
