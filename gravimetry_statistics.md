@@ -96,7 +96,7 @@ Make sure to read the [instructions on the proper use of volumetric pipettes lin
 
 *Notebook tips: (1) remember to prepare your laboratory notebook before arriving at the lab -- in addition to all of the required sections and information, make sure to leave appropriate boxes/tables for the actual volumes and masses of reagents used; (2) balanced equations for all chemical reactions should appear in a logical place in the notebook; and (3) include all safety and waste concerns in the locations that are appropriate in your procedure.* Make sure to review the guidelines at the beginning of the lab manual for how to appropriately prepare lab research notebooks.
 
-- Wash a 25 mL volumetric pipette and rinse with a small amount of the unknown solution. Using this pipette, transfer 25 mL of the unknown to each of two, clean, 250 mL beakers. Dilute each with about 75 mL of $0.1$ M HCl, and add 10 drops of methyl red indicator.
+- Wash a 25 mL volumetric pipette and rinse with a small amount of the unknown solution. Using this pipette, transfer 25 mL of the unknown to each of two, clean, 250 mL beakers. Dilute each with about 75 mL of 1 M HCl, and add 10 drops of methyl red indicator.
 
 - Add about 25 mL of ammonium oxalate solution to each beaker while stirring with a glass rod. After removing the rod, rinse it into the reaction beaker with a few mL of deionized water.
 
