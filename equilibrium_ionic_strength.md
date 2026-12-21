@@ -100,11 +100,11 @@ Also, though we will be using *disposable* plastic cuvettes, use the same cuvett
 
 **Note:** Do not use the solutions that you prepared in Parts 3 or 4 for this part of the experiment. Instead, use the solutions that are provided for you to use specifically in this section.
 
-- Add five drops of 1 M iron(III) chloride solution to a clean 100 mL beaker. Also add 5 drops of 1 M potassium thiocyanate solution to the beaker. Dilute this mixture with deionized water until the solution has a light orange-red color (around 30 mL). Mix the solution well.
+- Add one drop of 1 M iron(III) chloride solution to a clean 100 mL beaker. Also add 1 drop of 1 M potassium thiocyanate solution to the beaker. Dilute this mixture with deionized water until the solution has a light orange-red color (around 30 mL). Mix the solution well.
 
 - Pipet a 5.00 mL aliquot of this solution into each of five test tubes (numbered 1 to 5).
 
-- To test tube #1, add ~3 mL of deionized water. To test tube #2, add ~3 mL of $1$ M iron(III) chloride solution. To test tube #3, add ~3 mL of $1$ M potassium thiocyanate solution. To test tube #4, add ~3 mL of $1$ M potassium chloride solution. To test tube #5, add ~3 mL of $1$ M ammonium nitrate solution. Record all of your observations in a table as you perform these tests.
+- To test tube #1, add ~3 mL of deionized water. To test tube #2, add ~3 mL of 1 M iron(III) chloride solution. To test tube #3, add ~3 mL of 1 M potassium thiocyanate solution. To test tube #4, add ~3 mL of 1 M potassium chloride solution. To test tube #5, add ~3 mL of 1 M ammonium nitrate solution. Record all of your observations in a table as you perform these tests.
 
 - Prepare an ice bath (mostly ice with a very small amount of water) in a beaker. Place tube #1 in the ice and allow the solution to cool. Record your observations. Allow tube #1 to return to room temperature.
 
