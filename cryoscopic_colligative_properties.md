@@ -77,6 +77,8 @@ None of the chemicals in this experiment are hazardous waste, and all waste can 
 
 ## Post-Lab Assignment 
 
+### Data analysis
+
 - **Linear modeling for solution freezing points**
 
   Use Excel to plot temperature vs$.$ time graphs for each trial: the freezing point is found by finding the point of intersection of the extrapolations of the cooling curve and the freezing curve Note: your freezing and cooling curves will not necessarily be as straightforward as the examples in figure . Focus on finding freezing points, $T_f$, that are consistent with the shape of the curve and that **make sense** with the values recorded.
@@ -93,6 +95,8 @@ None of the chemicals in this experiment are hazardous waste, and all waste can 
 
   - Report your observed (1) average freezing point of pure water, (2) average van't Hoff factor for your ionic compound, both with relevant statistics and appropriate formatting (reviewing the [Molecular Size Determination experiment](molecular_size_monolayer) may be helpful).
 
+### Question for thought
+
 - **Compare to theoretical values**
 
   Collect the data for the other ionic compounds from other students in your section.
@@ -100,6 +104,8 @@ None of the chemicals in this experiment are hazardous waste, and all waste can 
   **In your post-lab**: present the observed van't Hoff factors for all the compounds measured in your section (in an appropriate exhibit for the type of data) and answer the following questions: how well do the measured van't Hoff coefficients agree with accepted values? Were some compounds more ideal than others?
 
   Remember to include appropriate quantitative comparisons where relevant.
+
+### Follow-up questions
 
 The following questions are not required for completing the post-lab assignment (treat them like the homework problems assigned from lecture), but will be helpful in understanding the experiment you completed and extending that understanding to future topics in the course. They may require some additional research beyond the information presented in this manual.
 
