@@ -32,7 +32,7 @@
 
 10. [Qualitative Analysis](qualitative_analysis)
 11. [Cryscopic Determination of Ionic Compounds](cryoscopic_colligative_properties)
-12. [Studying the Effect of Ionic Strength on Equilibrium]()
+12. [Studying the Effect of Ionic Strength on Equilibrium](equilibrium_ionic_strength)
 13. [Acid-Base Titrations with Indicators]()
 14. [Potentiometric Titrations of Weak Acids]()
 15. [Solubility Product of Lead Iodide]()
