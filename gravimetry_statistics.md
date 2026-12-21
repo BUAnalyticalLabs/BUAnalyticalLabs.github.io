@@ -190,6 +190,6 @@ Finally, remember that trying to do your work directly in Excel will likely lead
 
 - "Throwing out" data is tricky. Sometimes it is okay to just ignore a data point recorded, and other times you are required to perform a statistical analysis in order to determine if a point is to be discarded. Provide an example of each of these two scenarios, where data is *properly* discarded in these manners. What is the major difference between these two methods of discarding data? (Hint: consider the reason why the data is being thrown out.)
 
-*Post-lab tip: remember to cite all of the sources that you used in your research for the post-lab assignment.  The [Undergraduate's Guide to Writing in the Sciences](https://www.bu.edu/chemed/files/2021/02/UG-Guide-Writing-Sciences-v0.9.pdf\#page=29) chapters 3 and 4 have details for the correct formatting of sources.*
+*Post-lab tip: remember to cite all of the sources that you used in your research for the post-lab assignment.  The [Undergraduate's Guide to Writing in the Sciences](https://www.bu.edu/chemed/files/2021/02/UG-Guide-Writing-Sciences-v0.9.pdf#page=29) chapters 3 and 4 have details for the correct formatting of sources.*
 
 ## Footnotes
