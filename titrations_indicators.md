@@ -40,7 +40,7 @@ Phthalic acid ($${\rm H_2 C_8 H_4 O_4}$$) is a moderately weak diprotic acid and
 
 ## Procedure 
 
-For this experiment you will work individually. Bring a laptop to help with your data analysis.
+Bring a laptop to help with your data analysis.
 
 An additional precaution that we will use in this experiment is the use of freshly boiled (but cooled) deionized water to prepare the KHP solutions for titration. Boiling the water drives out the dissolved gases, including the $${\rm CO_2}$$, which would otherwise react with the solutions as described above. A *limited* supply of boiled deionized water will be available to you. Please make sure that you only use this boiled water for preparing the KHP solutions, and not for routine glassware washing and rinsing.
 
