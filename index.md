@@ -48,7 +48,7 @@
 2. [Molecular Size Determination](molecular_size_monolayer)
 3. [Gravimetry Determination of Calcium](gravimetry_statistics)
 4. [Statistical Survey of Indicators]()
-5. [Potentiometric Titrations of Weak Acids]()
+5. [Potentiometric Titrations of Weak Acids](titrations_potentiometric_1week)
 6. [Introdution to Molecular Spectroscopy](spectroscopy_workshop)
 7. [Colorimetric Determination of Iron Content](colorimetry)
 8. [Spectroscopic Investigation of Acid-Base Indicators]()
