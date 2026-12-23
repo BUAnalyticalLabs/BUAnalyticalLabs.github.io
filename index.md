@@ -34,7 +34,7 @@
 11. [Cryscopic Determination of Ionic Compounds](cryoscopic_colligative_properties)
 12. [Studying the Effect of Ionic Strength on Equilibrium](equilibrium_ionic_strength)
 13. [Acid-Base Titrations with Indicators](titrations_indicators)
-14. [Potentiometric Titrations of Weak Acids]()
+14. [Potentiometric Titrations of Weak Acids](titrations_potentiometric_2weeks)
 15. [Solubility Product of Lead Iodide]()
 16. [Fluorescein as a pH Dependent Biosensor]()
 17. [Writing Workshop 2]()
