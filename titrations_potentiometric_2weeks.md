@@ -6,7 +6,7 @@ Until now we've relied on the use of indicators for determining the endpoint of 
 
 In this experiment we will be studying the titrations of weak acids with sodium hydroxide, $${\rm NaOH}$$, a strong base. *Titration curves*, plots of pH of titration solution versus volume of titrant (base) added, are extremely useful and provide a wealth of information about the acids. The shapes of these curves will take on one of several characteristic shapes depending on the number of acidic protons, the relative strength ($${\rm p}K_a$$) of the acidic protons, and the relative concentrations of the acid and base used. The most important points on a titration curve are the *equivalence points*. In general, these points are easily identified by a sharp change in pH and are the points at which the moles of base added are exactly equal to the moles of acidic protons.
 
-We will begin the experiment by constructing the titration curves of two well-known weak acids, acetic acid and phosphoric acid. Acetic acid (), the acidic component of most vinegars, is a monoprotic weak acid. Monoprotic acids are acids that contain only a single acidic proton and have the titration reaction:
+We will begin the experiment by constructing the titration curves of two well-known weak acids, acetic acid and phosphoric acid. Acetic acid, $${\rm CH_3 COOH}$$, the acidic component of most vinegars, is a monoprotic weak acid. Monoprotic acids are acids that contain only a single acidic proton and have the titration reaction:
 
 $${\rm HA} \, (aq) + {\rm OH^-} \, (aq) \to {\rm A^-} \, (aq) + {\rm H_2 O} \, (l)$$
 
@@ -246,6 +246,6 @@ All waste from this experiment will be collected in the general aqueous waste co
 
 - Based on what we know about the nature of these unknown acids, how critical is it that we standardize the base for use in this experiment? What would be the error in the MW of your unknown if the concentration of the NaOH were off by a small amount? Explain briefly.
 
-- Based on the $${\rm p} K_a$$ values of glycine hydrochloride, estimate the percentage of molecules that are fully protonated in a solution with pH = 4.40, showing any sample calculations.
+- Based on the literature $${\rm p} K_a$$ values of glycine hydrochloride, estimate the percentage of molecules that are fully protonated in a solution with pH = 4.40, showing any sample calculations.
 
 ## Footnotes
